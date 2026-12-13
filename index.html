@@ -335,40 +335,31 @@
     .modules-sec { background: #FFFFFF; }
     .themes-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
+      grid-template-columns: 1fr;
+      gap: 10px;
       margin-bottom: 18px;
     }
-    @media (min-width: 768px) { .themes-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
+    @media (min-width: 768px) { .themes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
     .theme-card {
-      border-radius: 16px;
+      border-radius: 14px;
       overflow: hidden;
       background: #FFFFFF;
       border: 1px solid rgba(31,59,45,0.12);
-      box-shadow: 0 6px 18px rgba(31,59,45,0.07);
+      box-shadow: 0 4px 14px rgba(31,59,45,0.06);
       transition: transform 0.2s ease, box-shadow 0.2s ease;
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
+      align-items: stretch;
       height: 100%;
     }
-    .theme-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(31,59,45,0.12); }
-    .theme-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-bottom: 3px solid #C86A4B; }
-    .theme-card-body { padding: 10px 12px 12px; text-align: left; display: flex; flex-direction: column; flex: 1; }
-    .theme-card-eyebrow { font-size: 10px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #C86A4B; margin-bottom: 3px; display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+    .theme-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(31,59,45,0.11); }
+    .theme-card img { width: 92px; min-width: 92px; height: auto; object-fit: cover; display: block; border-right: 3px solid #C86A4B; }
+    @media (min-width: 768px) { .theme-card img { width: 110px; min-width: 110px; } }
+    .theme-card-body { padding: 9px 12px; text-align: left; display: flex; flex-direction: column; justify-content: center; flex: 1; min-width: 0; }
+    .theme-card-eyebrow { font-size: 10px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #C86A4B; margin-bottom: 2px; display: flex; align-items: center; justify-content: space-between; gap: 6px; }
     .theme-card-count { color: #265E73; background: #EFF5F7; padding: 1px 7px; border-radius: 999px; font-size: 9.5px; font-weight: 800; letter-spacing: 0.02em; text-transform: none; }
-    .theme-card-title { font-size: 0.9rem; font-weight: 800; color: #1B2838; line-height: 1.2; margin-bottom: 4px; }
-    .theme-card-desc { font-size: 0.74rem; color: #4b5d52; line-height: 1.38; margin-bottom: 0; }
-    .theme-card.is-extra { display: none; }
-    .themes-grid.show-all .theme-card.is-extra { display: flex; }
-    .modules-toggle-wrap { text-align: center; margin: -4px 0 18px; }
-    .modules-toggle-btn {
-      display: inline-flex; align-items: center; gap: 6px;
-      background: var(--cream); color: #1B2838;
-      border: 1px solid rgba(27,40,56,0.18); border-radius: 999px;
-      padding: 9px 18px; font-family: inherit; font-size: 0.8rem; font-weight: 800;
-      cursor: pointer; transition: background 0.2s ease, border-color 0.2s ease;
-    }
-    .modules-toggle-btn:hover { background: #EFECE6; border-color: #C86A4B; }
+    .theme-card-title { font-size: 0.88rem; font-weight: 800; color: #1B2838; line-height: 1.2; margin-bottom: 3px; }
+    .theme-card-desc { font-size: 0.74rem; color: #4b5d52; line-height: 1.35; margin-bottom: 0; }
     .modules-list {
       background: var(--cream);
       border: 1px solid rgba(27,94,67,0.12);
@@ -864,7 +855,7 @@
             <div class="theme-card-desc">Identifique utensílios, ferramentas, alimentos, objetos antigos e elementos familiares do cotidiano.</div>
           </div>
         </div>
-        <div class="theme-card is-extra">
+        <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-01.webp?v=4" alt="Módulo 07 — Formas e Percepção Visual" />
           <div class="theme-card-body">
             <div class="theme-card-eyebrow"><span>Módulo 07</span><span class="theme-card-count">15 atividades</span></div>
@@ -872,7 +863,7 @@
             <div class="theme-card-desc">Desafios com formas, contornos, padrões ilustrados, encaixes e quebra-cabeças.</div>
           </div>
         </div>
-        <div class="theme-card is-extra">
+        <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-02.webp?v=4" alt="Módulo 08 — Lembranças e Histórias" />
           <div class="theme-card-body">
             <div class="theme-card-eyebrow"><span>Módulo 08</span><span class="theme-card-count">15 atividades</span></div>
@@ -880,7 +871,7 @@
             <div class="theme-card-desc">Cenas ilustradas, costumes e situações de outras épocas que convidam à conversação e ao compartilhamento de experiências.</div>
           </div>
         </div>
-        <div class="theme-card is-extra">
+        <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-03.webp?v=4" alt="Módulo 09 — Atividades Manuais" />
           <div class="theme-card-body">
             <div class="theme-card-eyebrow"><span>Módulo 09</span><span class="theme-card-count">15 atividades</span></div>
@@ -888,7 +879,7 @@
             <div class="theme-card-desc">Colagens, montagens, composição de figuras e manipulação de peças ilustradas.</div>
           </div>
         </div>
-        <div class="theme-card is-extra">
+        <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-04.webp?v=4" alt="Módulo 10 — Jogos e Dinâmicas Visuais" />
           <div class="theme-card-body">
             <div class="theme-card-eyebrow"><span>Módulo 10</span><span class="theme-card-count">15 atividades</span></div>
@@ -896,12 +887,6 @@
             <div class="theme-card-desc">Bingos de imagens, dominós ilustrados, trilhas cooperativas e jogos individuais ou coletivos.</div>
           </div>
         </div>
-      </div>
-
-      <div class="modules-toggle-wrap">
-        <button type="button" id="modules-toggle-btn" class="modules-toggle-btn" onclick="toggleModules()">
-          Ver mais 4 módulos (Módulos 07 a 10) ↓
-        </button>
       </div>
 
       <div class="modules-list" style="padding:14px 18px;">
@@ -1090,14 +1075,6 @@
     function scrollToOffer() {
       const el = document.getElementById("comprar-mapa-btn") || document.getElementById("ofertas");
       if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
-
-    function toggleModules() {
-      const grid = document.querySelector(".themes-grid");
-      const btn = document.getElementById("modules-toggle-btn");
-      if (!grid || !btn) return;
-      const expanded = grid.classList.toggle("show-all");
-      btn.textContent = expanded ? "Mostrar menos módulos ↑" : "Ver mais 4 módulos (Módulos 07 a 10) ↓";
     }
 
     // FAQ
